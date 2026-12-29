@@ -5,3 +5,4 @@ Check these off as you review them!
 - [ ] **Palindrome Number** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Palindrome%20Number)
 - [ ] **Plus One** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Plus%20One)
 - [ ] **Length of Last Word** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Length%20of%20Last%20Word)
+- [ ] **Remove Element** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Element)
