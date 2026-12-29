@@ -22,3 +22,6 @@ All solved problems organized by pattern/category.
 
 ## Array Traversal/Counting
 - [Max Consecutive Ones](./LeetCode/Easy/Max%20Consecutive%20Ones) - *Easy*
+
+## Prefix Sum
+- [Running Sum of 1d Array](./LeetCode/Easy/Running%20Sum%20of%201d%20Array) - *Easy*
