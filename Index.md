@@ -18,3 +18,6 @@ All solved problems organized by pattern/category.
 ## Two Pointers
 - [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) - *Easy*
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
+
+## Array Traversal/Counting
+- [Max Consecutive Ones](./LeetCode/Easy/Max%20Consecutive%20Ones) - *Easy*
