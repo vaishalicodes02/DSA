@@ -16,4 +16,5 @@ All solved problems organized by pattern/category.
 - [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
 
 ## Two Pointers
+- [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) - *Easy*
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
