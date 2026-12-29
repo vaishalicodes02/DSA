@@ -7,3 +7,4 @@ Check these off as you review them!
 - [ ] **Length of Last Word** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Length%20of%20Last%20Word)
 - [ ] **Remove Element** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Element)
 - [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
+- [ ] **Max Consecutive Ones** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Max%20Consecutive%20Ones)
