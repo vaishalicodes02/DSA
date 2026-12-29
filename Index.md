@@ -10,6 +10,7 @@ All solved problems organized by pattern/category.
 - [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) - *Easy*
 
 ## Arrays & Hashing
+- [Contains Duplicate](./LeetCode/Easy/Contains%20Duplicate) - *Easy*
 - [Shuffle the Array](./LeetCode/Easy/Shuffle%20the%20Array) - *Easy*
 - [Build Array from Permutation](./LeetCode/Easy/Build%20Array%20from%20Permutation) - *Easy*
 - [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
