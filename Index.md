@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 
 ## String Traversal
 - [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
+
+## Two Pointers
+- [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
