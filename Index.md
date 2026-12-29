@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Math & Geometry
 - [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
+
+## Linear Search
+- [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) - *Easy*
