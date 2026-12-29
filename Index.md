@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Linear Search
 - [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) - *Easy*
+
+## Arrays & Hashing
+- [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
