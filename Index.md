@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
+
+## String Traversal
+- [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
