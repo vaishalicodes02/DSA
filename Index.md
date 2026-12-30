@@ -10,6 +10,7 @@ All solved problems organized by pattern/category.
 - [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) - *Easy*
 
 ## Arrays & Hashing
+- [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) - *Easy*
 - [Count Distinct in Array](./GeeksForGeeks/Easy/Count%20Distinct%20in%20Array) - *Easy*
 - [Missing Element in Range](./GeeksForGeeks/Medium/Missing%20Element%20in%20Range) - *Medium*
 - [Contains Duplicate](./LeetCode/Easy/Contains%20Duplicate) - *Easy*
