@@ -12,3 +12,4 @@ Check these off as you review them!
 - [ ] **Running Sum of 1d Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Running%20Sum%20of%201d%20Array)
 - [ ] **Concatenation of Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Concatenation%20of%20Array)
 - [ ] **Shuffle the Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Shuffle%20the%20Array)
+- [ ] **Move Zeroes** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Move%20Zeroes)
