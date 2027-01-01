@@ -13,3 +13,4 @@ Check these off as you review them!
 - [ ] **Concatenation of Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Concatenation%20of%20Array)
 - [ ] **Shuffle the Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Shuffle%20the%20Array)
 - [ ] **Move Zeroes** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Move%20Zeroes)
+- [ ] **Add Digits** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Add%20Digits)
