@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Math & Geometry
+- [Power of Two](./LeetCode/Easy/Power%20of%20Two) - *Easy*
 - [Add Digits](./LeetCode/Easy/Add%20Digits) - *Easy*
 - [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
 
